@@ -1,0 +1,240 @@
+※ 공개용 사본: 계정명·호스트명·IP 주소를 예시 값으로 바꿨습니다. 그 외 내용은 당시 기록 그대로입니다.
+
+1. Client
+user@host:~/submission/exec $ ./client
+=============================
+  TCP 장치 제어 클라이언트
+=============================
+서버 IP 입력: 192.0.2.4
+[클라이언트] 서버에 연결 중... (192.0.2.4)
+[오류] 서버 연결 실패!
+서버 IP 다시 입력: 192.0.2.103
+[클라이언트] 서버 연결 성공! (192.0.2.103)
+
+[ Device Control Menu ]
+1. LED ON
+2. LED OFF
+3. Set Brightness
+4. BUZZER ON
+5. BUZZER OFF
+6. SENSOR ON
+7. SENSOR OFF
+8. SEGMENT DISPLAY
+9. SEGMENT STOP
+l. 로그 조회
+0. Exit
+Select: 1
+[클라이언트] 전송: LED_ON
+
+[ Device Control Menu ]
+1. LED ON
+2. LED OFF
+3. Set Brightness
+4. BUZZER ON
+5. BUZZER OFF
+6. SENSOR ON
+7. SENSOR OFF
+8. SEGMENT DISPLAY
+9. SEGMENT STOP
+l. 로그 조회
+0. Exit
+Select: 2
+[클라이언트] 전송: LED_OFF
+
+[ Device Control Menu ]
+1. LED ON
+2. LED OFF
+3. Set Brightness
+4. BUZZER ON
+5. BUZZER OFF
+6. SENSOR ON
+7. SENSOR OFF
+8. SEGMENT DISPLAY
+9. SEGMENT STOP
+l. 로그 조회
+0. Exit
+Select: 3
+밝기 선택 (1=최저, 2=중간, 3=최대): 2
+[클라이언트] 전송: LED_BRIGHTNESS 레벨=2
+
+[ Device Control Menu ]
+1. LED ON
+2. LED OFF
+3. Set Brightness
+4. BUZZER ON
+5. BUZZER OFF
+6. SENSOR ON
+7. SENSOR OFF
+8. SEGMENT DISPLAY
+9. SEGMENT STOP
+l. 로그 조회
+0. Exit
+Select: 4
+[클라이언트] 전송: BUZZER_ON
+
+[ Device Control Menu ]
+1. LED ON
+2. LED OFF
+3. Set Brightness
+4. BUZZER ON
+5. BUZZER OFF
+6. SENSOR ON
+7. SENSOR OFF
+8. SEGMENT DISPLAY
+9. SEGMENT STOP
+l. 로그 조회
+0. Exit
+Select: 5
+[클라이언트] 전송: BUZZER_OFF
+
+[ Device Control Menu ]
+1. LED ON
+2. LED OFF
+3. Set Brightness
+4. BUZZER ON
+5. BUZZER OFF
+6. SENSOR ON
+7. SENSOR OFF
+8. SEGMENT DISPLAY
+9. SEGMENT STOP
+l. 로그 조회
+0. Exit
+Select: 6
+[클라이언트] 전송: SENSOR_ON
+
+[ Device Control Menu ]
+1. LED ON
+2. LED OFF
+3. Set Brightness
+4. BUZZER ON
+5. BUZZER OFF
+6. SENSOR ON
+7. SENSOR OFF
+8. SEGMENT DISPLAY
+9. SEGMENT STOP
+l. 로그 조회
+0. Exit
+Select:
+[센서] 밝음 감지 → LED OFF
+Select:
+[센서] 밝음 감지 → LED OFF
+Select:
+[센서] 밝음 감지 → LED OFF
+Select:
+[센서] 밝음 감지 → LED OFF
+Select:
+[센서] 어두움 감지 → LED ON
+Select:
+[센서] 어두움 감지 → LED ON
+Select:
+[센서] 어두움 감지 → LED ON
+Select:
+[센서] 밝음 감지 → LED OFF
+Select: 7
+[클라이언트] 전송: SENSOR_OFF
+
+[ Device Control Menu ]
+1. LED ON
+2. LED OFF
+3. Set Brightness
+4. BUZZER ON
+5. BUZZER OFF
+6. SENSOR ON
+7. SENSOR OFF
+8. SEGMENT DISPLAY
+9. SEGMENT STOP
+l. 로그 조회
+0. Exit
+Select: 8
+숫자 입력 (0~9): 9
+[클라이언트] 전송: SEGMENT_START 숫자=9
+
+[ Device Control Menu ]
+1. LED ON
+2. LED OFF
+3. Set Brightness
+4. BUZZER ON
+5. BUZZER OFF
+6. SENSOR ON
+7. SENSOR OFF
+8. SEGMENT DISPLAY
+9. SEGMENT STOP
+l. 로그 조회
+0. Exit
+Select: 9
+[클라이언트] 전송: SEGMENT_STOP
+
+[ Device Control Menu ]
+1. LED ON
+2. LED OFF
+3. Set Brightness
+4. BUZZER ON
+5. BUZZER OFF
+6. SENSOR ON
+7. SENSOR OFF
+8. SEGMENT DISPLAY
+9. SEGMENT STOP
+l. 로그 조회
+0. Exit
+Select: l
+[클라이언트] 전송: LOG_VIEW
+
+[ Device Control Menu ]
+1. LED ON
+2. LED OFF
+3. Set Brightness
+4. BUZZER ON
+5. BUZZER OFF
+6. SENSOR ON
+7. SENSOR OFF
+8. SEGMENT DISPLAY
+9. SEGMENT STOP
+l. 로그 조회
+0. Exit
+Select:
+
+===== 명령 실행 기록 =====
+[2026-06-04 15:20:55] LED_ON
+[2026-06-04 15:20:58] LED_OFF
+[2026-06-04 15:21:03] SENSOR_ON
+[2026-06-04 15:21:13] SENSOR_OFF
+[2026-06-04 15:21:16] LOG_VIEW
+[2026-06-04 15:26:32] LED_ON
+[2026-06-04 15:26:33] LED_OFF
+[2026-06-04 15:26:34] LED_BRIGHTNESS
+[2026-06-04 15:26:36] 2
+[2026-06-04 15:26:43] LOG_VIEW
+[2026-06-04 15:42:17] LED_ON
+[2026-06-04 15:42:19] LED_OFF
+[2026-06-04 15:42:25] LED_BRIGHTNESS
+[2026-06-04 15:42:27] 2
+[2026-06-04 15:42:35] BUZZER_ON
+[2026-06-04 15:42:36] BUZZER_OFF
+[2026-06-04 15:42:37] SENSOR_ON
+[2026-06-04 15:42:49] SENSOR_OFF
+[2026-06-04 15:42:52] SEGMENT_START
+[2026-06-04 15:42:54] 9
+[2026-06-04 15:43:02] SEGMENT_STOP
+[2026-06-04 15:43:05] LOG_VIEW
+========================
+Select: 0
+[클라이언트] 종료
+
+2. server
+
+user@host:~/submission/exec $ ./server
+[Daemon] 서버 시작됨 (PID: 3056)
+
+# 서버 명령 수신 로그 (cmd_log.txt)
+$ cat cmd_log.txt
+[2026-06-04 15:42:17] LED_ON
+[2026-06-04 15:42:19] LED_OFF
+[2026-06-04 15:42:25] LED_BRIGHTNESS
+[2026-06-04 15:42:35] BUZZER_ON
+[2026-06-04 15:42:36] BUZZER_OFF
+[2026-06-04 15:42:37] SENSOR_ON
+[2026-06-04 15:42:49] SENSOR_OFF
+[2026-06-04 15:42:52] SEGMENT_START
+[2026-06-04 15:43:02] SEGMENT_STOP
+[2026-06-04 15:43:05] LOG_VIEW
+

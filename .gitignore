@@ -1,0 +1,21 @@
+# 빌드 산출물 (build/는 현재 버전, exec/는 이전 버전)
+build/
+exec/
+*.o
+*.so
+
+# 실행 중 생성되는 로그
+*.log
+cmd_log.txt
+
+# 공개 제외: 교육기관 제출 자료, 내부 IP가 남은 화면, 이전 문서, 원본 사진
+docs/Manual.pdf
+docs/README.md
+misc/tcp.png
+misc/circuit_real.jpg
+/*.txt
+review-reports/
+
+# 인증정보·편집기 설정
+.env
+.vscode/
